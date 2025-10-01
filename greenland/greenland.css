@@ -1,0 +1,41 @@
+#bapak1 {
+    width: 350px;
+    height: 250px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+#anak1 {
+    width: 100%;
+    height: 50%;
+    background-color: white;
+}
+
+#anak2 {
+    width: 100%;
+    height: 50%;
+    background-color: #D00C33;
+}
+
+#anak3 {
+    width: 160px;
+    height: 160px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 45px;
+    left: 60px;
+    overflow: hidden;
+}
+
+#cucu1 {
+    background-color: #D00C33;
+    height: 50%;
+}
+
+#cucu2 {
+    background-color: white;
+    height: 50%;
+}

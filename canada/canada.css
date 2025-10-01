@@ -1,0 +1,26 @@
+#bapak1 {
+    width: 500px;
+    height: 300px;
+    display: flex;
+    border: 1px solid black;
+}
+
+#anak1,
+#anak3 {
+    flex: 2;
+    background-color: red;
+}
+
+#anak2 {
+    flex: 1;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#anak2 img {
+    width: 70%;
+    height: auto;
+    display: block;
+}
